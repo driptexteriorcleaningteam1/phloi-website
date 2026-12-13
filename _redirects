@@ -8,6 +8,9 @@
 /guide-src.html        /   301!
 /netlify/*             /   301!
 
+# Every public form posts here. The function checks the post and hands real ones to Netlify Forms (netlify/functions/form.js)
+/send                  /.netlify/functions/form   200
+
 # Thank-you page after a form submission
 /thanks                /thanks.html            200
 

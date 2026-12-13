@@ -697,8 +697,8 @@
           <p class="lp-lede">Send this and Phoenix replies himself with a couple of times for a call. On the call I show you what your dashboard would look like and what it'd cost. No pitch deck, no pressure. Prefer email? <a href="mailto:contact@phloi.com" style="text-decoration:underline">contact@phloi.com</a></p>
         </div>
       </div>
-      <form action="/thanks?from=dashboard" class="lp-form reveal" name="phloi-dashboard" method="POST" data-netlify="true" netlify-honeypot="bot-field">
-        <input type="hidden" name="form-name" value="phloi-dashboard">
+      <form action="/send" class="lp-form reveal" method="POST">
+        <input type="hidden" name="form" value="dashboard">
         <input type="hidden" name="enquiry-type" value="Your Custom Dashboard">
         <p hidden><label>Don't fill this out if you're human: <input name="bot-field"></label></p>
         <div><label for="d-name">Name *</label><input id="d-name" name="name" type="text" required autocomplete="name"></div>
