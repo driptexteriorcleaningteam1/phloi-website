@@ -1,5 +1,6 @@
-# Static site: no build step. Publish the repo root, bundle the Netlify function.
+# Static site. The build only runs the form checks: a page with a form straight to Netlify Forms, or a broken
+# form checker, fails the build and the last good deploy stays live. Publish the repo root, bundle the functions.
 [build]
   publish = "."
-  command = ""
+  command = "node --test netlify/tests/form.test.js"
   functions = "netlify/functions"

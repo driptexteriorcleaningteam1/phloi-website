@@ -126,6 +126,21 @@ test('public forms post to /send, name their form, and have no Netlify form name
   }
 });
 
+// Runs on every Netlify build (netlify.toml), so a new page with a form straight to Netlify Forms cannot go live.
+test('no public page posts straight to Netlify Forms', () => {
+  const hidden = new Set(['forms.html', 'onboarding.html']);
+  const pages = fs.readdirSync(root).filter(f => f.endsWith('.html') && !hidden.has(f));
+  assert.ok(pages.includes('index.html'));
+  for (const f of pages) {
+    const html = fs.readFileSync(path.join(root, f), 'utf8');
+    assert.ok(!/data-netlify|netlify-honeypot|name="form-name"/.test(html), f + ' has a Netlify form: post it to /send instead');
+    for (const m of html.matchAll(/<form\b[^>]*>/g)) {
+      const action = (m[0].match(/action="([^"]*)"/) || [])[1];
+      assert.ok(action === undefined || action === '/send', f + ' has a form posting to ' + action);
+    }
+  }
+});
+
 test('submission-created passes only the checked forms with an email, under the names the dashboard knows', async () => {
   process.env.INTAKE_SECRET = 'test-key';
   const run = (form_name, data) => created.handler({ body: JSON.stringify({ payload: { form_name, id: 'x', created_at: 'now', data } }) });
