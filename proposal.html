@@ -321,13 +321,6 @@
         <span class="pk-b">Best if you want control and a fixed one off cost</span>
         <span class="pk-tick" aria-hidden="true"></span>
       </button>
-      <button type="button" class="pick" data-offer="run" aria-pressed="false">
-        <span class="pk-k">02</span>
-        <span class="pk-t">Done for you</span>
-        <span class="pk-d">I build the same machine and then run it, month to month, and you do not touch it. You get booked jobs and none of the admin.</span>
-        <span class="pk-b">Best if you would rather buy the outcome than learn the tools</span>
-        <span class="pk-tick" aria-hidden="true"></span>
-      </button>
     </div>
     <div class="next-row">
       <button class="btn" type="button" id="go" disabled>Next →</button>
@@ -401,54 +394,6 @@
     </div>
   </footer>
 </article>
-
-<article class="proposal" id="p-run" data-offer="run">
-  <header class="p-head">
-    <div class="p-meta">
-      <span class="eyebrow">Proposal for <span class="fill" data-fill="client" data-hint="Tap and type your name" contenteditable="true" spellcheck="false">[Your name]</span>, <span class="fill" data-fill="business" data-hint="Tap and type your business" contenteditable="true" spellcheck="false">[Your business]</span></span>
-      <span class="eyebrow"><span class="fill" data-fill="date" data-hint="Date" contenteditable="true" spellcheck="false">[Date]</span></span>
-    </div>
-    <h2 class="p-title">Done for you</h2>
-    <p class="p-tag">I build the same machine and then I run it, month to month. You get booked jobs and none of the admin.</p>
-    <div class="na">
-      <div><span class="na-l">Now</span><span class="na-t">Work slipping while you are out on the tools, and nobody with time to chase it.</span></div>
-      <div class="na-after"><span class="na-l">After</span><span class="na-t">Enquiries answered whether or not you are on the tools, quotes chased without anybody remembering to, and a monthly review where the numbers are already done.</span></div>
-    </div>
-  </header>
-  <div class="cols">
-    <section class="p-sec">
-      <h3>What you get</h3>
-      <ul class="get"><li><b>Client Acquisition, run for you:</b> the offer, the ads and the sales process behind them. Tested, tuned, and budget pushed into whatever is producing booked jobs.</li><li><b>AI, run for you:</b> follow ups, chased quotes, job admin and review asks. I read what the automations actually said to your customers and sharpen them.</li><li><b>A monthly review:</b> the numbers already done, and I come to you if something needs a decision, like your prices changing or the ads outrunning what you can handle.</li><li><b>Everything in your name:</b> the ad account, the number and the pipeline. The running of it is mine, the ownership is yours.</li><li><b>Sign off on every message:</b> each automation written out in plain English before it goes live. It quotes what you tell it to quote and nothing else.</li></ul>
-    </section>
-    <section class="p-sec">
-      <h3>How it works</h3>
-      <ol class="tl"><li><span class="when">Twenty minutes</span><b>A call</b><span class="d">What you do, what you charge, and how much work you can handle. No pitch. If it is not the right fit I will say so on the call.</span></li><li><span class="when">Paid, credited back</span><b>I audit what is running</b><span class="d">What your ads have cost you, how enquiries get answered now, and where the leaks are. Go ahead with the build and it comes off the total.</span></li><li><span class="when">Within 48 hours</span><b>A written brief and a real number</b><span class="d">What I found, what I would build, and what it costs monthly. One page, yours to keep either way.</span></li></ol>
-      <h3 class="from-h">From you</h3>
-      <div class="chips"><span class="chip">About an hour, once</span><span class="chip">Access to your tools</span><span class="chip">Photos of real jobs</span><span class="chip">Your real prices</span><span class="chip">An honest read on capacity</span></div>
-    </section>
-  </div>
-  <section class="p-sec choose">
-    <h3>Pick one</h3>
-    <div class="opts">
-  <button type="button" class="opt" data-opt="audit" aria-pressed="false">
-    <span class="opt-tick" aria-hidden="true"></span>
-    <span class="opt-head"><span class="opt-name">Start with the audit</span><span class="opt-pick" data-off="Tap to choose" data-on="Chosen">Tap to choose</span></span>
-    <ul><li>Twenty minute call first, to see if it is worth doing.</li><li>Then the audit, and a written scope and price within forty eight hours.</li><li>Go ahead with the build and the audit fee comes off the total.</li></ul>
-    <span class="opt-price"><span class="price-line"><span class="price-n">$000</span><span class="price-l">audit, credited off the build if you go ahead</span></span><span class="price-line"><span class="price-n">Quoted</span><span class="price-l">monthly, set by what the audit finds</span></span></span>
-  </button>
-</div>
-  </section>
-  <footer class="p-foot">
-    <p class="go">Happy with it? Tap the option you want above, then fill in the short form below and hit Send to Phoenix. A yes is not a contract: nothing is owed and nothing starts until you have read the written scope and my <a href="/terms" style="color:inherit;text-decoration:underline;text-underline-offset:3px">terms</a>. Prefer email? <a href="mailto:contact@phloi.com">contact@phloi.com</a></p>
-    <a class="btn" href="#s-about">Send it to Phoenix &darr;</a>
-    <div class="sign">
-      <div><span class="sign-l">Yes from</span><span class="sign-line"></span></div>
-      <div><span class="sign-l">Option</span><span class="sign-line chosen" data-chosen></span></div>
-      <div><span class="sign-l">Date</span><span class="sign-line"></span></div>
-      <div class="sign-by"><span class="sign-l">Prepared by</span><span>Phoenix, Phloi &middot; <a href="mailto:contact@phloi.com">contact@phloi.com</a></span></div>
-    </div>
-  </footer>
-</article>
   </section>
 
   <section class="step-card" id="s-about" hidden>
@@ -498,8 +443,10 @@
 
 <script>
 (function(){
-  var OFFER_NAMES = { day:'Done alongside you', run:'Done for you' };
-  var ORDER = ['day','run'];
+  var OFFER_NAMES = { day:'Done alongside you' };
+  var ORDER = ['day'];
+  // One way of working, so the page opens straight on its proposal: no picker, no back link.
+  var SOLO = ORDER.length === 1;
   var NOTE_DEFAULT = 'Pick one above to see that proposal. Nothing is sent until you press Send at the bottom.';
   var chosen = '';
   var pickSec = document.getElementById('s-pick'), s3 = document.getElementById('s3'), aboutSec = document.getElementById('s-about');
@@ -513,7 +460,7 @@
     chosen = key;
     props.forEach(function(p){ if (p.id === 'p-' + key) p.setAttribute('data-active',''); else p.removeAttribute('data-active'); });
     pickSec.hidden = true; s3.hidden = false; aboutSec.hidden = false;
-    others.innerHTML = 'Or look at ' + ORDER.filter(function(k){ return k !== key; })
+    others.innerHTML = SOLO ? '' : 'Or look at ' + ORDER.filter(function(k){ return k !== key; })
       .map(function(k){ return '<button type="button" class="lnk" data-offer="' + k + '">' + esc(OFFER_NAMES[k]) + '</button>'; })
       .join(' and ') + '.';
     others.querySelectorAll('.lnk').forEach(function(b){ b.addEventListener('click', function(){ showOffer(b.dataset.offer, true); }); });
@@ -548,7 +495,7 @@
   goBtn.addEventListener('click', function(){ if (selected) showOffer(selected, true); });
   document.getElementById('back').addEventListener('click', showPicker);
 
-  // Done alongside you / Done for you: exclusive per proposal, written onto the sign-off line.
+  // One service or both: exclusive per proposal, written onto the sign-off line.
   props.forEach(function(p){
     var opts = p.querySelectorAll('.opt'), signLine = p.querySelector('[data-chosen]');
     opts.forEach(function(o){ o.addEventListener('click', function(){
@@ -666,8 +613,10 @@
   document.getElementById('reset').addEventListener('click', function(){
     document.querySelectorAll('.opt').forEach(function(o){ o.setAttribute('aria-pressed','false'); o.querySelector('.opt-pick').textContent = o.querySelector('.opt-pick').dataset.off; });
     document.querySelectorAll('[data-chosen]').forEach(function(el){ el.textContent = ''; });
-    select(''); resetAbout(); showPicker();
+    select(''); resetAbout(); if (SOLO) showOffer(ORDER[0]); else showPicker();
   });
+
+  if (SOLO) { document.querySelector('.back-row').hidden = true; showOffer(ORDER[0], false); }
 })();
 </script>
 </body>

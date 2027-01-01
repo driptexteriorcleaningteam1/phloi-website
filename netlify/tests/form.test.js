@@ -76,7 +76,7 @@ test('a real enquiry is handed to the hidden form with only its own fields, then
 
 test('proposal and dashboard forms go to their own hidden forms and thank you pages', async () => {
   fresh();
-  let r = await post({ form: 'proposal', name: 'Sam', business: 'Lee Washing', email: 'sam@lee.com', 'option-chosen': 'Done for you', phone: '' });
+  let r = await post({ form: 'proposal', name: 'Sam', business: 'Lee Washing', email: 'sam@lee.com', 'option-chosen': 'Done alongside you', phone: '' });
   assert.strictEqual(r.headers.Location, '/thanks?from=proposal');
   assert.strictEqual(new URLSearchParams(calls[0].opts.body).get('form-name'), 'phloi-proposal-reply');
   r = await post({ form: 'dashboard', 'enquiry-type': 'Your Custom Dashboard', name: 'Jo', email: 'jo@jo.com', business: 'Jo Co', message: 'Spreadsheets' });

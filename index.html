@@ -4,10 +4,10 @@
 <script>document.documentElement.className+=" js";</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Phloi · Marketing, Sales & AI for service businesses</title>
-<meta name="description" content="Phloi builds the Marketing, Sales and AI that get service businesses more leads, more booked jobs, and less admin. Get in touch.">
-<meta property="og:title" content="Phloi · Marketing, Sales & AI for service businesses">
-<meta property="og:description" content="I build the client acquisition and AI that get service businesses more leads, more booked jobs, and less admin.">
+<title>Phloi · More booked jobs for service businesses</title>
+<meta name="description" content="I run an exterior cleaning business, and I build the ads, follow ups and AI replies that help other service businesses win more jobs with less admin.">
+<meta property="og:title" content="Phloi · More booked jobs for service businesses">
+<meta property="og:description" content="Ads, follow ups and AI replies for service businesses, built by someone who runs one.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://phloi.com/">
 <meta property="og:site_name" content="Phloi">
@@ -134,13 +134,13 @@
   .row a{border-bottom:2px solid var(--accent)}
   .row a:hover{background:var(--accent)}
 
-  /* ---------- Two ways: contrast carries the meaning ---------- */
-  .ways{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2.4vw,26px);margin-top:clamp(34px,4.4vw,56px)}
+  /* ---------- The way of working: one card, full width ---------- */
+  .ways{display:grid;grid-template-columns:1fr;gap:clamp(16px,2.4vw,26px);margin-top:clamp(34px,4.4vw,56px)}
   .way{border:2px solid var(--ink);border-radius:18px;padding:clamp(24px,3.2vw,38px);display:flex;flex-direction:column;background:var(--card);transition:transform .2s ease}
   .way:hover{transform:translateY(-3px)}
   .way h3{font-weight:800;font-size:clamp(1.5rem,2.7vw,2.15rem);margin-bottom:12px}
   .way .lede{font-weight:600;font-size:17px;margin-bottom:12px}
-  .way p{color:var(--ink-2);font-size:16px}
+  .way p{color:var(--ink-2);font-size:16px;max-width:62ch}
   .way .tag{margin-top:26px;padding-top:18px;border-top:1px solid var(--line);font-size:14.5px;color:var(--ink-2);display:flex;flex-wrap:wrap;gap:8px;align-items:center}
   .way .chip{font-weight:600;color:var(--ink);background:var(--accent);border-radius:100px;padding:5px 13px;font-size:14px}
   .way .price-at{font-weight:600;color:var(--ink);border:1.5px solid var(--line);border-radius:100px;padding:4px 12px;font-size:14px;margin-left:auto}
@@ -213,7 +213,6 @@
     .f-grid{grid-template-columns:1fr 1fr}
   }
   @media(max-width:980px){
-    .ways{grid-template-columns:1fr}
     .tri{grid-template-columns:1fr}
   }
   @media(max-width:640px){
@@ -258,7 +257,7 @@
       "url": "https://phloi.com/",
       "logo": "https://phloi.com/og-image.png",
       "image": "https://phloi.com/og-image.png",
-      "description": "Phloi builds the marketing, sales and AI systems that get service businesses more leads, more booked jobs and less admin.",
+      "description": "Phloi builds the ads, sales process and AI that help service businesses win more jobs with less admin.",
       "email": "contact@phloi.com",
       "areaServed": "AU",
       "founder": {
@@ -289,23 +288,15 @@
           "name": "What do you actually do?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Two things. Client Acquisition brings the work in and closes it: your offer priced so it is worth replying to, ads built from your real work, and the sales process behind them. AI keeps the back end and fulfilment tight: follow ups that fire whether or not you remember, quotes chased until they are answered, job admin off your evenings, and a daily read on your numbers. Take one or take both. Most people take both, because more enquiries coming in is exactly what makes work start slipping out the back."
+            "text": "Two things. Client Acquisition gets you more work: your offer, your ads and the sales process that turns enquiries into jobs. AI takes care of the admin: fast replies, quote follow ups, review requests and a daily look at your numbers. You can take one or both."
           }
         },
         {
           "@type": "Question",
-          "name": "What are the two ways of working?",
+          "name": "What does done alongside you mean?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Done alongside you is a single day where I teach you to build it. Your hands on the keyboard, mine off it, and I stay on it with you for the thirty days after. Done for you is where I build the same machine and then run it, month to month, and you do not touch it. Same build either way. The only difference is whose hands are on it and who runs it afterwards."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Which one should I pick?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "If you want control and a fixed one off cost, done alongside you. If you would rather buy the outcome than learn the tools, done for you. If you are torn, tell me which hurts more: not enough work coming in, or work slipping while you are out on the tools. That usually answers it in about a minute, and I will tell you on the call if I think you are picking the wrong one."
+            "text": "It is one day where I teach you to build it yourself. You are on the keyboard and I walk you through it. After that you run it, with 30 days of support from me."
           }
         },
         {
@@ -313,7 +304,7 @@
           "name": "Do you only work with trades?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Mostly trades and home services, because that is what I run myself and what the systems were built on. The same setup works for any business where the job starts with an enquiry and ends with a booking, so I do take on cleaners, health and beauty, consultants and professional services when the fit is right. Different industries, same problem: good leads going quiet because nobody got back to them fast enough."
+            "text": "Mostly trades and home services, because that is the work I know. It also suits other businesses that take enquiries and bookings, like health and beauty, consultants and professional services."
           }
         },
         {
@@ -321,7 +312,7 @@
           "name": "Do I have to change the software I already use?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. It gets built around what you have got: your phone number, your inbox, your calendar, your job management software. If something you are using is genuinely holding you back, I will tell you, but you will not be relearning your own business on new tools. You do not need to be technical either way."
+            "text": "No. I work with the phone number, inbox, calendar and job software you already have. If one of them is holding you back, I will tell you. You do not need to be technical."
           }
         },
         {
@@ -329,7 +320,7 @@
           "name": "Will the AI sound like a robot?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Not the way I set it up. It replies in your words, with your prices and your rules, not a generic chatbot script. It is worth being clear about what it does and does not do: it handles the repetitive part, answering fast, chasing quotes that go quiet, asking for reviews and keeping the admin moving. It does not close jobs. Sales does that, and that part stays yours. Anything it is unsure about comes straight to you with the full conversation attached."
+            "text": "It uses your words, your prices and your rules, and you can read its messages before they go live. It handles replies, follow ups and review requests. Closing the job is still up to you. If it is unsure about something, it sends you the whole conversation."
           }
         },
         {
@@ -337,7 +328,7 @@
           "name": "What if the AI gets something wrong?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It can only quote the prices and rules you gave it. Anything it has not been told, it says you will come back to them and sends you the thread. Every message it sends is written out in plain English before it goes live, so you know exactly what it says to your customers and why, and you can change how it responds whenever you like."
+            "text": "It is set up to use only the prices and rules you give it. If a customer asks something it has not been told, it says you will get back to them and passes the conversation to you. You can change what it says at any time."
           }
         },
         {
@@ -345,7 +336,7 @@
           "name": "How fast does this happen?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Done alongside you is one day, and if ads are part of it, they are spending real money by lunch. Dates are limited because it is one client per day and I run my own business around them. Done for you starts with a twenty minute call and an audit, then a written scope and price within forty eight hours, and the build follows from there."
+            "text": "It takes one day. If ads are part of it, they are running by lunch. I only take one client a day, so dates are limited."
           }
         },
         {
@@ -353,7 +344,7 @@
           "name": "What does it cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Done alongside you is one payment, agreed in writing before anything starts, with thirty days of support included. Done for you is quoted after a call and an audit, because what it costs to run depends on your services, your margins and how much work you can take, and quoting that blind would be guessing with your money. Ad spend and your own AI subscription are separate, paid by you directly, and never pass through me. Ask me for whichever document fits, and the full numbers are in it."
+            "text": "$2,500 to $3,500 for one service, or $3,500 to $5,000 for both, including 30 days of support. You pay once, and the price is agreed in writing before we start. Ad spend and your AI subscription are extra, and you pay for those directly. The custom dashboard is quoted separately."
           }
         },
         {
@@ -361,7 +352,7 @@
           "name": "What if it doesn't work?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Nobody can promise you a number from ads or AI, and anyone who does is guessing with your money. What I can promise: you see the whole thing running on a real business, mine, before you pay a cent. The scope and price are in writing before anything starts. Everything is in your name, so nothing is rented from me and nothing breaks if you walk."
+            "text": "I cannot promise you a number of jobs, and I would be careful of anyone who does. You can see it running in my own business before you pay. You get the scope and price in writing before we start. Everything is in your name, so you keep it whatever happens."
           }
         }
       ]
@@ -397,8 +388,8 @@
   <section class="hero">
     <div class="wrap">
       <div class="reveal">
-        <h1>I run my own exterior cleaning business, and I build what keeps <span class="under">yours booked</span></h1>
-        <p class="lead">Mine is Dript Exterior Cleaning. Yours might be roofing, plumbing or lawns: same missed calls, same quotes going cold. I build the ads, the sales process behind them, and the AI that answers every enquiry and chases every quote.</p>
+        <h1>Win more jobs. Spend <span class="under">less time</span> chasing them.</h1>
+        <p class="lead">I'm Phoenix. I run Dript Exterior Cleaning, and I help other service businesses set up what I use in mine: ads that bring in enquiries, AI that replies to them in seconds, and follow ups on every quote.</p>
 
         <p class="need-lead">Which sounds more like you?</p>
         <div class="need-grid" role="group" aria-label="What's slowing your business down?">
@@ -444,7 +435,7 @@
         </div>
 
         <div class="f-foot">
-          <button class="btn btn--accent" type="submit">Submit <span class="arw" aria-hidden="true">→</span></button>
+          <button class="btn btn--accent" type="submit">Send it to me <span class="arw" aria-hidden="true">→</span></button>
           <p style="flex-basis:100%;font-size:13px;line-height:1.55;color:var(--ink-3);margin-top:12px;margin-top:0">By sending this you agree to my <a href="/privacy" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Privacy Policy</a>. I reply by email.</p>
         </div>
       </form>
@@ -457,7 +448,7 @@
     <div class="wrap">
       <div class="reveal">
         <span class="kicker">What I do</span>
-        <h2 class="sec-title">How I can help</h2>
+        <h2 class="sec-title">More work coming in.<br>Less admin to do.</h2>
       </div>
 
       <div class="rows">
@@ -465,44 +456,37 @@
           <span class="n">01</span>
           <div>
             <h3>Client Acquisition</h3>
-            <p>Your offer priced so it is worth replying to, then Facebook and Instagram ads built from photos of your real jobs and aimed at your suburbs. I write the ads and make the images. Then the sales process behind them, because sales is what closes a job and ads just decide how many chances you get at it.</p>
+            <p>Ads that bring in enquiries, and a sales process that turns them into jobs. First we sort out your offer and your pricing. Then we build Facebook and Instagram ads from photos of your real jobs, and show them in the suburbs you want to work in.</p>
           </div>
         </div>
         <div class="row reveal">
           <span class="n">02</span>
           <div>
             <h3>AI</h3>
-            <p>Every enquiry, whether it is a form, a text or a missed call, gets a reply in seconds, written the way you would write it and using your prices. Quotes chased, job admin off your evenings, review asks and a daily read on your numbers. It does not close anything. It makes sure nothing slips while you are out on the tools.</p>
+            <p>Every form, text and missed call gets a reply in seconds, in your words and with your prices. Quotes get followed up, happy customers get asked for a review, and job admin stops eating your evenings. You still close the sale.</p>
           </div>
         </div>
         <div class="row reveal">
           <span class="n">03</span>
           <div>
             <h3>Your Custom Dashboard</h3>
-            <p>A separate build, on top of either service. Jobs, quotes, crew, follow up and money on one screen, sitting over the tools you already use. The same system I run Dript on. <a href="/dashboard">See what is inside</a>.</p>
+            <p>Your jobs, quotes, crew, follow ups and money on one screen. It is an add on, and it works with the software you already have. I run Dript on the same system. <a href="/dashboard">See what is inside</a>.</p>
           </div>
         </div>
       </div>
 
-      <p class="sec-intro reveal">Same build either way. The only difference is whose hands are on it afterwards.</p>
+      <p class="sec-intro reveal">I teach you to build it and run it yourself, so you never have to wait on me to change something.</p>
 
       <div class="ways">
         <a class="way reveal" href="#inquiry-form" data-wants="Done alongside you">
           <h3>Done <span class="hl">alongside</span> you</h3>
-          <p class="lede">You run it. Nobody to wait on.</p>
-          <p>One day, your hands on the keyboard and mine off it. I show you how every piece works, then the logins are yours. Change a price, a message or an ad yourself, the day you decide to.</p>
-          <span class="tag">Best if <span class="chip">you want the keys</span> <span class="price-at">starts at $2,500</span></span>
-        </a>
-
-        <a class="way reveal" href="#inquiry-form" data-wants="Done for you">
-          <h3>Done <span class="hl">for</span> you</h3>
-          <p class="lede">I run it. You take the booked jobs.</p>
-          <p>The same build, then I run it month to month. I watch it, chase what goes quiet and fix what is not working. You sign off anything new. Nothing lands in your evenings.</p>
-          <span class="tag">Best if <span class="chip">you never want to touch it</span> <span class="price-at">monthly retainer</span></span>
+          <p class="lede">We build it together in one day.</p>
+          <p>You are on the keyboard and I walk you through every step. You keep all the logins, so you can change a price, a message or an ad whenever you like. If you get stuck in the 30 days after, call or text me.</p>
+          <span class="tag"><span class="chip">One day, then 30 days of support</span> <span class="price-at">from $2,500</span></span>
         </a>
       </div>
 
-      <p class="sec-intro reveal">Done alongside you is $2,500 to $3,500 for one service, or $3,500 to $5,000 for both, one payment, with thirty days of support after it. Done for you is a monthly retainer, quoted after a twenty minute call and an audit, because what it takes to run depends on your services, your margins and how much work you can take. Ad spend and your own AI subscription are separate, paid by you directly, and they never pass through me.</p>
+      <p class="sec-intro reveal">Done alongside you costs $2,500 to $3,500 for one service, or $3,500 to $5,000 for both. You pay once. Ad spend and your AI subscription are extra, and you pay for those directly.</p>
     </div>
   </section>
 
@@ -550,22 +534,22 @@
     <div class="wrap">
       <div class="reveal">
         <span class="kicker">Why it works</span>
-        <h2 class="sec-title">Built around you,<br>not the software.</h2>
-        <p class="statement">Off-the-shelf tools make you bend your business to fit them. I do it the <span class="hl">other way round</span>, built around how your business actually works, plugged into what you already use.</p>
+        <h2 class="sec-title">I built it for my<br>own business first.</h2>
+        <p class="statement">Dript runs on it. I can show you <span class="hl">the real thing working</span> before you pay a cent.</p>
       </div>
 
       <div class="tri">
         <div class="t reveal">
-          <h4>Plugged into what you already use</h4>
-          <p>I shape the setup around how you already work, not the other way round. Your process stays yours. It just runs smoother.</p>
+          <h4>Keep the software you use</h4>
+          <p>It connects to your phone number, inbox, calendar and job software, so you are not starting again with new tools.</p>
         </div>
         <div class="t reveal">
-          <h4>Everything talks to each other</h4>
-          <p>Your marketing, sales, AI and follow-ups wired together, so nothing falls through the cracks and you're not copying data between tabs.</p>
+          <h4>Stop typing things twice</h4>
+          <p>Your ads, enquiries, quotes and follow ups are linked. Nothing has to be copied from one app to another.</p>
         </div>
         <div class="t reveal">
-          <h4>Grows with you</h4>
-          <p>What I build holds up when you get busier. More leads and more jobs shouldn't mean more chaos.</p>
+          <h4>You own all of it</h4>
+          <p>Every account is in your name and you hold the logins. Nothing is rented from me.</p>
         </div>
       </div>
     </div>
@@ -575,50 +559,46 @@
   <section id="faq" class="band" style="padding-top:0">
     <div class="wrap">
       <div class="reveal">
-        <span class="kicker">Straight answers</span>
-        <h2 class="sec-title">Questions,<br>answered honestly.</h2>
+        <span class="kicker">FAQ</span>
+        <h2 class="sec-title">Common questions</h2>
       </div>
 
       <div class="faq-list">
         <details class="faq reveal">
           <summary>What do you actually do? <span class="pm" aria-hidden="true"></span></summary>
-          <div class="answer">Two things. <b>Client Acquisition</b> brings the work in and closes it: your offer priced so it is worth replying to, ads built from your real work, and the sales process behind them. <b>AI</b> keeps the back end and fulfilment tight: follow ups that fire whether or not you remember, quotes chased until they are answered, job admin off your evenings, and a daily read on your numbers. Take one or take both. Most people take both, because more enquiries coming in is exactly what makes work start slipping out the back.</div>
+          <div class="answer">Two things. <b>Client Acquisition</b> gets you more work: your offer, your ads and the sales process that turns enquiries into jobs. <b>AI</b> takes care of the admin: fast replies, quote follow ups, review requests and a daily look at your numbers. You can take one or both.</div>
         </details>
         <details class="faq reveal">
-          <summary>What are the two ways of working? <span class="pm" aria-hidden="true"></span></summary>
-          <div class="answer"><b>Done alongside you</b> is a single day where I teach you to build it. Your hands on the keyboard, mine off it, and I stay on it with you for the thirty days after. <b>Done for you</b> is where I build the same machine and then run it, month to month, and you do not touch it. Same build either way. The only difference is whose hands are on it and who runs it afterwards.</div>
-        </details>
-        <details class="faq reveal">
-          <summary>Which one should I pick? <span class="pm" aria-hidden="true"></span></summary>
-          <div class="answer">If you want control and a fixed one off cost, done alongside you. If you would rather buy the outcome than learn the tools, done for you. If you are torn, tell me which hurts more: not enough work coming in, or work slipping while you are out on the tools. That usually answers it in about a minute, and I will tell you on the call if I think you are picking the wrong one.</div>
+          <summary>What does done alongside you mean? <span class="pm" aria-hidden="true"></span></summary>
+          <div class="answer">It is one day where I teach you to build it yourself. You are on the keyboard and I walk you through it. After that you run it, with 30 days of support from me.</div>
         </details>
         <details class="faq reveal">
           <summary>Do you only work with trades? <span class="pm" aria-hidden="true"></span></summary>
-          <div class="answer">Mostly trades and home services, because that is what I run myself and what the systems were built on. The same setup works for any business where the job starts with an enquiry and ends with a booking, so I do take on cleaners, health and beauty, consultants and professional services when the fit is right. Different industries, same problem: good leads going quiet because nobody got back to them fast enough.</div>
+          <div class="answer">Mostly trades and home services, because that is the work I know. It also suits other businesses that take enquiries and bookings, like health and beauty, consultants and professional services.</div>
         </details>
         <details class="faq reveal">
           <summary>Do I have to change the software I already use? <span class="pm" aria-hidden="true"></span></summary>
-          <div class="answer">No. It gets built around what you have got: your phone number, your inbox, your calendar, your job management software. If something you are using is genuinely holding you back, I will tell you, but you will not be relearning your own business on new tools. You do not need to be technical either way.</div>
+          <div class="answer">No. I work with the phone number, inbox, calendar and job software you already have. If one of them is holding you back, I will tell you. You do not need to be technical.</div>
         </details>
         <details class="faq reveal">
           <summary>Will the AI sound like a robot? <span class="pm" aria-hidden="true"></span></summary>
-          <div class="answer">Not the way I set it up. It replies in your words, with your prices and your rules, not a generic chatbot script. It is worth being clear about what it does and does not do: it handles the repetitive part, answering fast, chasing quotes that go quiet, asking for reviews and keeping the admin moving. <b>It does not close jobs. Sales does that, and that part stays yours.</b> Anything it is unsure about comes straight to you with the full conversation attached.</div>
+          <div class="answer">It uses your words, your prices and your rules, and you can read its messages before they go live. It handles replies, follow ups and review requests. <b>Closing the job is still up to you.</b> If it is unsure about something, it sends you the whole conversation.</div>
         </details>
         <details class="faq reveal">
           <summary>What if the AI gets something wrong? <span class="pm" aria-hidden="true"></span></summary>
-          <div class="answer">It can only quote the prices and rules you gave it. Anything it has not been told, it says you will come back to them and sends you the thread. Every message it sends is written out in plain English before it goes live, so you know exactly what it says to your customers and why, and you can change how it responds whenever you like.</div>
+          <div class="answer">It is set up to use only the prices and rules you give it. If a customer asks something it has not been told, it says you will get back to them and passes the conversation to you. You can change what it says at any time.</div>
         </details>
         <details class="faq reveal">
           <summary>How fast does this happen? <span class="pm" aria-hidden="true"></span></summary>
-          <div class="answer">Done alongside you is one day, and if ads are part of it, they are spending real money by lunch. Dates are limited because it is one client per day and I run my own business around them. Done for you starts with a twenty minute call and an audit, then a written scope and price within forty eight hours, and the build follows from there.</div>
+          <div class="answer">It takes one day. If ads are part of it, they are running by lunch. I only take one client a day, so dates are limited.</div>
         </details>
         <details class="faq reveal">
           <summary>What does it cost? <span class="pm" aria-hidden="true"></span></summary>
-          <div class="answer">Done alongside you is one payment, agreed in writing before anything starts, with thirty days of support included. Done for you is quoted after a call and an audit, because what it costs to run depends on your services, your margins and how much work you can take, and quoting that blind would be guessing with your money. Ad spend and your own AI subscription are separate, paid by you directly, and never pass through me. Ask me for whichever document fits, and the full numbers are in it.</div>
+          <div class="answer">$2,500 to $3,500 for one service, or $3,500 to $5,000 for both, including 30 days of support. You pay once, and the price is agreed in writing before we start. Ad spend and your AI subscription are extra, and you pay for those directly. The custom dashboard is quoted separately.</div>
         </details>
         <details class="faq reveal">
           <summary>What if it doesn't work? <span class="pm" aria-hidden="true"></span></summary>
-          <div class="answer">Nobody can promise you a number from ads or AI, and anyone who does is guessing with your money. What I can promise: you see the whole thing running on a real business, mine, before you pay a cent. The scope and price are in writing before anything starts. Everything is in your name, so nothing is rented from me and nothing breaks if you walk.</div>
+          <div class="answer">I cannot promise you a number of jobs, and I would be careful of anyone who does. You can see it running in my own business before you pay. You get the scope and price in writing before we start. Everything is in your name, so you keep it whatever happens.</div>
         </details>
       </div>
     </div>
@@ -638,7 +618,7 @@
     </div>
     <div class="foot-bottom">
       <span>&copy; <span id="year">2026</span> Phloi · Marketing, Sales &amp; AI · <a href="/privacy" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Privacy</a> · <a href="/terms" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Terms</a></span>
-      <span>Built around how your business actually works.</span>
+      <span>Built by someone who runs a service business.</span>
     </div>
   </div>
 </footer>
@@ -722,7 +702,7 @@
       if(msg&&!msg.value&&HINT[key])msg.placeholder=HINT[key];
     });});
 
-    /* The two option cards carry their choice into the form. */
+    /* The way card carries its choice into the form. */
     document.querySelectorAll('.way[data-wants]').forEach(function(c){
       c.addEventListener('click',function(){
         var w=c.dataset.wants,h=document.getElementById('f-wants'),n=document.getElementById('f-wants-note');
