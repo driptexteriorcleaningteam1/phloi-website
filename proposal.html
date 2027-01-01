@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Proposal · Phloi</title>
-<meta name="description" content="Pick what you need and see the proposal: what you get, how it works, and what it costs.">
+<meta name="description" content="What you get, how it works, and what it costs.">
 <meta name="robots" content="noindex">
 <meta property="og:title" content="Your Phloi proposal">
-<meta property="og:description" content="What you get, how it works and what it costs. Pick the option that fits and send it back.">
+<meta property="og:description" content="What you get, how it works and what it costs. Happy with it? Send it back.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://phloi.com/proposal">
 <meta property="og:site_name" content="Phloi">
@@ -193,9 +193,8 @@
   .mock img{display:block;width:100%;height:auto;border-radius:2px}
 
   .choose{margin-top:32px;padding-top:28px;border-top:1px solid var(--line)}
-  .opts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-  .opt{text-align:left;font:inherit;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:var(--r);padding:20px;cursor:pointer;display:flex;flex-direction:column;gap:12px;position:relative}
-  .opt:hover{border-color:var(--ink)}
+  .opts{display:grid;grid-template-columns:1fr;gap:12px}
+  .opt{text-align:left;font:inherit;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:var(--r);padding:20px;display:flex;flex-direction:column;gap:12px;position:relative}
   .opt[aria-pressed="true"]{border-color:var(--ink);background:var(--chosen-bg)}
   .opt-tick{width:18px;height:18px;border-radius:2px;border:1px solid var(--ink-3);position:absolute;top:20px;right:20px;background:var(--card)}
   .opt[aria-pressed="true"] .opt-tick{background:var(--ink);border-color:var(--ink)}
@@ -317,7 +316,7 @@
       <button type="button" class="pick" data-offer="day" aria-pressed="false">
         <span class="pk-k">01</span>
         <span class="pk-t">Done alongside you</span>
-        <span class="pk-d">One full day, side by side. I teach you to build it, your hands on the keyboard, then I stay on it with you for the month after.</span>
+        <span class="pk-d">Half a day, side by side. I teach you to build it, then you have a month of direct support.</span>
         <span class="pk-b">Best if you want control and a fixed one off cost</span>
         <span class="pk-tick" aria-hidden="true"></span>
       </button>
@@ -347,7 +346,7 @@
       <span class="eyebrow"><span class="fill" data-fill="date" data-hint="Date" contenteditable="true" spellcheck="false">[Date]</span></span>
     </div>
     <h2 class="p-title">Done alongside you</h2>
-    <p class="p-tag">One full day, side by side. Your hands on the keyboard, mine off it. You finish the day owning it, because you are the one who built it.</p>
+    <p class="p-tag">Half a day, side by side. You are on the keyboard and I teach you to build it. Then you have a month of direct support from me.</p>
     <div class="na">
       <div><span class="na-l">Now</span><span class="na-t">Quotes that go quiet, calls that ring out, and work that goes to whoever answered first.</span></div>
       <div class="na-after"><span class="na-l">After</span><span class="na-t">Ads you understand, every quote chased without you thinking about it, and one screen showing what is in the pipe.</span></div>
@@ -360,35 +359,27 @@
     </section>
     <section class="p-sec">
       <h3>How it works</h3>
-      <ol class="tl"><li><span class="when">As soon as the date is set</span><b>Your pre day PDF</b><span class="d">About three hours all up, most of it gathering photos. Three items wait on somebody else, so start those the day it arrives.</span></li><li><span class="when">The day itself</span><b>Build, then learn to drive it</b><span class="d">Morning we build whatever you picked, every click yours. Afternoon you learn to read the numbers and work the pipeline. If ads are on your list they are spending by lunch.</span></li><li><span class="when">The 30 days after</span><b>I stay on it</b><span class="d">Weekly tune ups on what your ads cost per booked job, a read through what the automations said to real customers, and a direct line to me.</span></li></ol>
+      <ol class="tl"><li><span class="when">As soon as the date is set</span><b>Your pre day PDF</b><span class="d">About three hours all up, most of it gathering photos. Three items wait on somebody else, so start those the day it arrives.</span></li><li><span class="when">The day itself</span><b>Build, then learn to drive it</b><span class="d">Half a day. We build it together, every click yours, then I show you how to read the numbers and work the pipeline.</span></li><li><span class="when">The month after</span><b>I stay on it</b><span class="d">Weekly tune ups on what your ads cost per booked job, a read through what the automations said to real customers, and a direct line to me.</span></li></ol>
       <h3 class="from-h">From you</h3>
-      <div class="chips"><span class="chip">A full day, hands on</span><span class="chip">About three hours of prep</span><span class="chip">Photos of real jobs</span><span class="chip">Your real prices</span><span class="chip">Ten minutes a day after</span></div>
+      <div class="chips"><span class="chip">Half a day, hands on</span><span class="chip">About three hours of prep</span><span class="chip">Photos of real jobs</span><span class="chip">Your real prices</span><span class="chip">Ten minutes a day after</span></div>
     </section>
   </div>
   <section class="p-sec choose">
-    <h3>Pick one</h3>
+    <h3>The price</h3>
     <div class="opts">
-  <button type="button" class="opt" data-opt="one" aria-pressed="false">
-    <span class="opt-tick" aria-hidden="true"></span>
-    <span class="opt-head"><span class="opt-name">One service</span><span class="opt-pick" data-off="Tap to choose" data-on="Chosen">Tap to choose</span></span>
-    <ul><li>Client Acquisition or AI, whichever is hurting more.</li><li>The full day, plus thirty days of support.</li><li>One payment. It holds your date and is not refundable.</li></ul>
-    <span class="opt-price"><span class="price-line"><span class="price-n">$2,500 to $3,500</span><span class="price-l">one payment, thirty days of support included</span></span><span class="price-line"><span class="price-n">+ ad spend</span><span class="price-l">about $1,000 to $1,500 a month, paid to Meta on your own card</span></span></span>
-  </button>
-
-  <button type="button" class="opt" data-opt="both" aria-pressed="false">
-    <span class="opt-tick" aria-hidden="true"></span>
-    <span class="opt-head"><span class="opt-name">Both services</span><span class="opt-pick" data-off="Tap to choose" data-on="Chosen">Tap to choose</span></span>
-    <ul><li>Client Acquisition and AI, built the same day.</li><li>The two run together: more enquiries coming in is what makes work slip out the back.</li><li>One payment. It holds your date and is not refundable.</li></ul>
-    <span class="opt-price"><span class="price-line"><span class="price-n">$3,500 to $5,000</span><span class="price-l">one payment, thirty days of support included</span></span><span class="price-line"><span class="price-n">+ ad spend</span><span class="price-l">about $1,000 to $1,500 a month, paid to Meta on your own card</span></span></span>
-  </button>
+  <div class="opt">
+    <span class="opt-head"><span class="opt-name">Half a day plus 1 month of direct support</span></span>
+    <ul><li>Client Acquisition, AI or both, depending on what your business needs.</li><li>One payment. It holds your date and is not refundable.</li><li>Need to move your date? Give me notice and I will move it for free.</li></ul>
+    <span class="opt-price"><span class="price-line"><span class="price-n">$3,500</span><span class="price-l">one off</span></span><span class="price-line"><span class="price-n">+ ad spend</span><span class="price-l">only if we run ads: about $1,000 to $1,500 a month, paid to Meta on your own card</span></span></span>
+  </div>
 </div>
   </section>
   <footer class="p-foot">
-    <p class="go">Happy with it? Tap the option you want above, then fill in the short form below and hit Send to Phoenix. A yes is not a contract: nothing is owed and nothing starts until you have read the written scope and my <a href="/terms" style="color:inherit;text-decoration:underline;text-underline-offset:3px">terms</a>. Prefer email? <a href="mailto:contact@phloi.com">contact@phloi.com</a></p>
+    <p class="go">Happy with it? Fill in the short form below and hit Send to Phoenix. A yes is not a contract: nothing is owed and nothing starts until you have read the written scope and my <a href="/terms" style="color:inherit;text-decoration:underline;text-underline-offset:3px">terms</a>. Prefer email? <a href="mailto:contact@phloi.com">contact@phloi.com</a></p>
     <a class="btn" href="#s-about">Send it to Phoenix &darr;</a>
     <div class="sign">
       <div><span class="sign-l">Yes from</span><span class="sign-line"></span></div>
-      <div><span class="sign-l">Option</span><span class="sign-line chosen" data-chosen></span></div>
+      <div><span class="sign-l">Option</span><span class="sign-line chosen" data-chosen>Half a day plus 1 month of support, $3,500</span></div>
       <div><span class="sign-l">Date</span><span class="sign-line"></span></div>
       <div class="sign-by"><span class="sign-l">Prepared by</span><span>Phoenix, Phloi &middot; <a href="mailto:contact@phloi.com">contact@phloi.com</a></span></div>
     </div>
@@ -495,17 +486,7 @@
   goBtn.addEventListener('click', function(){ if (selected) showOffer(selected, true); });
   document.getElementById('back').addEventListener('click', showPicker);
 
-  // One service or both: exclusive per proposal, written onto the sign-off line.
-  props.forEach(function(p){
-    var opts = p.querySelectorAll('.opt'), signLine = p.querySelector('[data-chosen]');
-    opts.forEach(function(o){ o.addEventListener('click', function(){
-      var on = o.getAttribute('aria-pressed') !== 'true';
-      opts.forEach(function(x){ x.setAttribute('aria-pressed', 'false'); x.querySelector('.opt-pick').textContent = x.querySelector('.opt-pick').dataset.off; });
-      o.setAttribute('aria-pressed', String(on)); o.querySelector('.opt-pick').textContent = on ? o.querySelector('.opt-pick').dataset.on : o.querySelector('.opt-pick').dataset.off;
-      signLine.textContent = on ? o.querySelector('.opt-name').textContent : '';
-      refreshAbout();
-    }); });
-  });
+  // One offer at one price, so the sign-off line is already filled in.
 
   // Fills: the name, business and date in each proposal header. One value fills every copy.
   function fillAll(key, val, fallback){
@@ -611,8 +592,6 @@
 
   if (printBtn) printBtn.addEventListener('click', function(){ window.print(); });
   document.getElementById('reset').addEventListener('click', function(){
-    document.querySelectorAll('.opt').forEach(function(o){ o.setAttribute('aria-pressed','false'); o.querySelector('.opt-pick').textContent = o.querySelector('.opt-pick').dataset.off; });
-    document.querySelectorAll('[data-chosen]').forEach(function(el){ el.textContent = ''; });
     select(''); resetAbout(); if (SOLO) showOffer(ORDER[0]); else showPicker();
   });
 
