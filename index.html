@@ -288,7 +288,7 @@
           "name": "What do you actually do?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Two things. Client Acquisition gets you more work: your offer, your ads and the sales process that turns enquiries into jobs. AI takes care of the admin: fast replies, quote follow ups, review requests and a daily look at your numbers. We work on whichever you need, or both."
+            "text": "Two things. Client Acquisition gets you more work: your offer, your ads and the sales process that turns enquiries into jobs. AI takes care of the admin: fast replies, quote follow ups, review requests and a daily look at your numbers. You can choose either one, or both."
           }
         },
         {
@@ -344,7 +344,7 @@
           "name": "What does it cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "$3,500, one off. That covers the half day and a month of direct support. It is not refundable, but if you need to move your date, give me notice and I will move it for free. Ad spend and your AI subscription are extra, and you pay for those directly. The custom dashboard is quoted separately."
+            "text": "$3,500, one off. That covers the half day and a month of direct support, whether you choose Client Acquisition, AI or both. It is not refundable, but if you need to move your date, give me notice and I will move it for free. Ad spend and your AI subscription are extra, and you pay for those directly. The custom dashboard is quoted separately."
           }
         },
         {
@@ -391,13 +391,16 @@
         <h1>Win more jobs. Spend <span class="under">less time</span> chasing them.</h1>
         <p class="lead">I'm Phoenix. I run Dript Exterior Cleaning, and I help other service businesses set up what I use in mine: ads that bring in enquiries, AI that replies to them in seconds, and follow ups on every quote.</p>
 
-        <p class="need-lead">Which sounds more like you?</p>
-        <div class="need-grid" role="group" aria-label="What's slowing your business down?">
-          <button type="button" class="need-opt" data-need="leads" aria-pressed="false">
-            <span class="no-arw" aria-hidden="true">+</span><span class="no-t">Not enough leads or sales</span>
+        <p class="need-lead">What do you want help with?</p>
+        <div class="need-grid" role="group" aria-label="What do you want help with?">
+          <button type="button" class="need-opt" data-need="ca" aria-pressed="false">
+            <span class="no-arw" aria-hidden="true">+</span><span class="no-t">Client Acquisition: win more jobs</span>
           </button>
-          <button type="button" class="need-opt" data-need="admin" aria-pressed="false">
-            <span class="no-arw" aria-hidden="true">+</span><span class="no-t">Buried in admin and follow ups</span>
+          <button type="button" class="need-opt" data-need="ai" aria-pressed="false">
+            <span class="no-arw" aria-hidden="true">+</span><span class="no-t">AI: less admin, faster replies</span>
+          </button>
+          <button type="button" class="need-opt" data-need="both" aria-pressed="false">
+            <span class="no-arw" aria-hidden="true">+</span><span class="no-t">Both</span>
           </button>
         </div>
       </div>
@@ -475,7 +478,7 @@
         </div>
       </div>
 
-      <p class="sec-intro reveal">I teach you to build it and run it yourself, so you never have to wait on me to change something.</p>
+      <p class="sec-intro reveal">Choose Client Acquisition, AI or both. I teach you to build it and run it yourself, so you never have to wait on me to change something.</p>
 
       <div class="ways">
         <a class="way reveal" href="#inquiry-form" data-wants="Done alongside you">
@@ -566,7 +569,7 @@
       <div class="faq-list">
         <details class="faq reveal">
           <summary>What do you actually do? <span class="pm" aria-hidden="true"></span></summary>
-          <div class="answer">Two things. <b>Client Acquisition</b> gets you more work: your offer, your ads and the sales process that turns enquiries into jobs. <b>AI</b> takes care of the admin: fast replies, quote follow ups, review requests and a daily look at your numbers. We work on whichever you need, or both.</div>
+          <div class="answer">Two things. <b>Client Acquisition</b> gets you more work: your offer, your ads and the sales process that turns enquiries into jobs. <b>AI</b> takes care of the admin: fast replies, quote follow ups, review requests and a daily look at your numbers. You can choose either one, or both.</div>
         </details>
         <details class="faq reveal">
           <summary>What does done alongside you mean? <span class="pm" aria-hidden="true"></span></summary>
@@ -594,7 +597,7 @@
         </details>
         <details class="faq reveal">
           <summary>What does it cost? <span class="pm" aria-hidden="true"></span></summary>
-          <div class="answer">$3,500, one off. That covers the half day and a month of direct support. It is not refundable, but if you need to move your date, give me notice and I will move it for free. Ad spend and your AI subscription are extra, and you pay for those directly. The custom dashboard is quoted separately.</div>
+          <div class="answer">$3,500, one off. That covers the half day and a month of direct support, whether you choose Client Acquisition, AI or both. It is not refundable, but if you need to move your date, give me notice and I will move it for free. Ad spend and your AI subscription are extra, and you pay for those directly. The custom dashboard is quoted separately.</div>
         </details>
         <details class="faq reveal">
           <summary>What if it doesn't work? <span class="pm" aria-hidden="true"></span></summary>
@@ -690,8 +693,8 @@
 <script>
   /* Hero picker: send the pick with the message, never overwrite their words. */
   (function(){
-    var LABEL={leads:'Not enough leads or sales',admin:'Buried in admin and follow ups'};
-    var HINT={leads:'e.g. Quiet weeks, then flat out. Not enough of the right enquiries.',admin:'e.g. We get enquiries but half go quiet before we even quote'};
+    var LABEL={ca:'Client Acquisition',ai:'AI',both:'Client Acquisition and AI'};
+    var HINT={ca:'e.g. Quiet weeks, then flat out. Not enough of the right enquiries.',ai:'e.g. We get enquiries but half go quiet before we even quote'};
     var opts=document.querySelectorAll('.need-opt');
     if(!opts.length)return;
     var need=document.getElementById('f-need'),msg=document.getElementById('f-message');

@@ -25,7 +25,7 @@ const post = (fields, extra = {}) => form.handler(Object.assign({
 }, extra));
 const fresh = () => { calls = []; answer = { status: 200 }; };
 
-const good = { form: 'enquiry', name: 'Ana', email: 'ana@diazroofing.com.au', business: 'Diaz Roofing', message: 'Quotes go quiet', instagram: '', need: 'Not enough leads or sales', wants: '', 'bot-field': '' };
+const good = { form: 'enquiry', name: 'Ana', email: 'ana@diazroofing.com.au', business: 'Diaz Roofing', message: 'Quotes go quiet', instagram: '', need: 'AI', wants: '', 'bot-field': '' };
 
 test('an empty homepage form (the bot posts of Nov and Dec 2026) is turned away and sends nothing', async () => {
   fresh();
@@ -69,14 +69,14 @@ test('a real enquiry is handed to the hidden form with only its own fields, then
   const sent = new URLSearchParams(calls[0].opts.body);
   assert.strictEqual(sent.get('form-name'), 'phloi-enquiry');
   assert.strictEqual(sent.get('email'), 'ana@diazroofing.com.au');
-  assert.strictEqual(sent.get('need'), 'Not enough leads or sales');
+  assert.strictEqual(sent.get('need'), 'AI');
   assert.ok(!sent.has('extra') && !sent.has('ip') && !sent.has('bot-field') && !sent.has('instagram'), 'nothing extra, nothing empty');
   assert.strictEqual(calls[0].opts.headers['User-Agent'], 'TestBrowser');
 });
 
 test('proposal and dashboard forms go to their own hidden forms and thank you pages', async () => {
   fresh();
-  let r = await post({ form: 'proposal', name: 'Sam', business: 'Lee Washing', email: 'sam@lee.com', 'option-chosen': 'Done alongside you', phone: '' });
+  let r = await post({ form: 'proposal', name: 'Sam', business: 'Lee Washing', email: 'sam@lee.com', 'option-chosen': 'AI: half a day plus 1 month of support, $3,500', phone: '' });
   assert.strictEqual(r.headers.Location, '/thanks?from=proposal');
   assert.strictEqual(new URLSearchParams(calls[0].opts.body).get('form-name'), 'phloi-proposal-reply');
   r = await post({ form: 'dashboard', 'enquiry-type': 'Your Custom Dashboard', name: 'Jo', email: 'jo@jo.com', business: 'Jo Co', message: 'Spreadsheets' });

@@ -117,7 +117,7 @@
   .about input::placeholder,.about textarea::placeholder{color:var(--ink-3)}
   .about input:focus,.about textarea:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 2px var(--fill-bg)}
   .pills{display:grid;gap:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--card)}
-  .pills[data-group="solution"]{grid-template-columns:1fr 1fr}
+  .pills[data-group="solution"]{grid-template-columns:repeat(3,1fr)}
   .pills[data-group="rev"]{grid-template-columns:repeat(5,1fr)}
   .pills[data-group="target"]{grid-template-columns:repeat(4,1fr) 1.6fr}
   .pill{font:inherit;font-size:13.5px;line-height:20px;height:calc(var(--ctl) - 2px);padding:0 10px;color:var(--ink);background:transparent;border:0;border-left:1px solid var(--line);border-radius:0;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:center}
@@ -365,21 +365,25 @@
     </section>
   </div>
   <section class="p-sec choose">
+    <h3>Choose what you want help with</h3>
+    <div class="pills" data-group="solution" role="group" aria-label="What you want help with" style="margin-bottom:24px">
+      <button type="button" class="pill" data-v="Client Acquisition" aria-pressed="false">Client Acquisition</button><button type="button" class="pill" data-v="AI" aria-pressed="false">AI</button><button type="button" class="pill" data-v="Client Acquisition and AI" aria-pressed="false">Both</button>
+    </div>
     <h3>The price</h3>
     <div class="opts">
   <div class="opt">
     <span class="opt-head"><span class="opt-name">Half a day plus 1 month of direct support</span></span>
-    <ul><li>Client Acquisition, AI or both, depending on what your business needs.</li><li>One payment. It holds your date and is not refundable.</li><li>Need to move your date? Give me notice and I will move it for free.</li></ul>
+    <ul><li>The same price for Client Acquisition, AI or both.</li><li>One payment. It holds your date and is not refundable.</li><li>Need to move your date? Give me notice and I will move it for free.</li></ul>
     <span class="opt-price"><span class="price-line"><span class="price-n">$3,500</span><span class="price-l">one off</span></span><span class="price-line"><span class="price-n">+ ad spend</span><span class="price-l">only if we run ads: about $1,000 to $1,500 a month, paid to Meta on your own card</span></span></span>
   </div>
 </div>
   </section>
   <footer class="p-foot">
-    <p class="go">Happy with it? Fill in the short form below and hit Send to Phoenix. A yes is not a contract: nothing is owed and nothing starts until you have read the written scope and my <a href="/terms" style="color:inherit;text-decoration:underline;text-underline-offset:3px">terms</a>. Prefer email? <a href="mailto:contact@phloi.com">contact@phloi.com</a></p>
+    <p class="go">Happy with it? Choose what you want help with above, then fill in the short form below and hit Send to Phoenix. A yes is not a contract: nothing is owed and nothing starts until you have read the written scope and my <a href="/terms" style="color:inherit;text-decoration:underline;text-underline-offset:3px">terms</a>. Prefer email? <a href="mailto:contact@phloi.com">contact@phloi.com</a></p>
     <a class="btn" href="#s-about">Send it to Phoenix &darr;</a>
     <div class="sign">
       <div><span class="sign-l">Yes from</span><span class="sign-line"></span></div>
-      <div><span class="sign-l">Option</span><span class="sign-line chosen" data-chosen>Half a day plus 1 month of support, $3,500</span></div>
+      <div><span class="sign-l">Option</span><span class="sign-line chosen" data-chosen>half a day plus 1 month of support, $3,500</span></div>
       <div><span class="sign-l">Date</span><span class="sign-line"></span></div>
       <div class="sign-by"><span class="sign-l">Prepared by</span><span>Phoenix, Phloi &middot; <a href="mailto:contact@phloi.com">contact@phloi.com</a></span></div>
     </div>
@@ -511,7 +515,7 @@
   if (q.get('business')) fillAll('business', q.get('business'), '[Your business]');
 
   // About the business: answers submitted to Phoenix, with a copy fallback.
-  var about = { name: '', business: '', email: '', phone: '', rev: '', target: '', goals: '', tried: '', success: '' };
+  var about = { solution: '', name: '', business: '', email: '', phone: '', rev: '', target: '', goals: '', tried: '', success: '' };
   var outEl = document.getElementById('ab-out'), noteEl = document.getElementById('ab-note');
   function bindText(id, key, fillKey, fallback){
     var el = document.getElementById(id); if (!el) return;
@@ -557,6 +561,7 @@
     setH('h-proposal', OFFER_NAMES[chosen] || '');
     setH('h-turnover', about.rev);
     setH('h-target', about.target);
+    document.querySelectorAll('[data-chosen]').forEach(function(el){ el.textContent = (about.solution ? about.solution + ': ' : '') + 'half a day plus 1 month of support, $3,500'; });
     setH('h-option', chosenOption());
     if (outEl && !outEl.hidden) outEl.value = summaryText();
     var pl = document.getElementById('print-about-list'), pa = document.getElementById('print-about');
